@@ -8,34 +8,19 @@ BlackWhole is a data store capable of storing various schemas of data. It should
 
 The following table specifies which of the concerns should be addressed by the BlackWhole, and which of them are irrelevant.
 
-### YES
-
-- Store historical data
-- Enforce high-level data schema (partial schema)
-- Have immutable data structure (not updatable)
-- Allows flexible (application specific) data
-- Provide means for correlation tracking
-- Sync-result queries
-- Async-result queries
-- Allows enumeration of big data sets
-- Server2Server authentication
-- ACL
-- Expose unified event data stream
-
-### MAYBE
-
-- Appendable data
-- Removable data (upon policy or TTL or something being fired)
-- Accounting
-- Retention policy (Define a resolution)
-- Digital signature validation
-
-### NO
-
-- Full schema validation
-- Notification upon specific events
-- Graphical User Interface
-- Any/all _magical_ inferences (i.e. full data schema, automatic segmentation, automatic tagging, etc.)
+YES | MAYBE | NO
+--- | ----- | --
+Store historical data | Appendable data | Full schema validation
+Enforce high-level data schema (partial schema) | Removable data (upon policy or TTL or something being fired) | Notification upon specific events
+Have immutable data structure (not updatable) | Accounting | Graphical User Interface
+Allows flexible (application specific) data | Retention policy (Define a resolution) | Any/all _magical_ inferences (i.e. full data schema, automatic
+Provide means for correlation tracking | Digital signature validation | segmentation, automatic tagging, etc.)
+Sync-result queries |
+Async-result queries |
+Allows enumeration of big data sets |
+Server2Server authentication |
+ACL |
+Expose unified event data stream |
 
 ## Instances / Variations
 

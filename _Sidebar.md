@@ -5,3 +5,7 @@
 ### Wormhole
 
 - [Service scope definition](https://github.com/clay-one/nursery/wiki/Wormhole-Service-Scope-Definition)
+
+### Enzyme
+
+- [Service scope definition](https://github.com/clay-one/nursery/wiki/Enzyme-Service-Scope-Definition)

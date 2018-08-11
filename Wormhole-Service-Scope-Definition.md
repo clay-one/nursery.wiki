@@ -14,7 +14,7 @@ The following table specifies which of the concerns should be addressed by the W
 - Exposes HTTP endpoints (Input, Output, Management APIs*)
 - Activity history logging
 - Activity status report (more of a consumer oriented feature)
-- Server to server authentication
+- Server to server authentication by identity 
 - Accounting
 - ACL (Authorization)
 - Retry (consumer level) / Delivery guarantee

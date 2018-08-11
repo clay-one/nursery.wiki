@@ -1,5 +1,3 @@
-# Wormhole Service Scope Definition Document
-
 ## General Definition
 
 Wormhole is a message broker responsible for managing fire-and-forget system notifications while maintaining traceability and security.

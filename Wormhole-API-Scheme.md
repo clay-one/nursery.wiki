@@ -39,6 +39,13 @@ POST | api/authorization/rule |  Register rule | [REGISTER ACL RULE MODEL](#regi
 PUT | api/authorization/rule |  Edit rule | [EDIT ACL RULE MODEL](#edit-acl-rule-model)
 DELETE | api/authorization/rule/{id} |  Delete rule 
 
+### Administrative
+
+Method |  Url | Title | Model
+:--- | :--- | :---  | ---
+GET | api/publishers | Get all publishers | [GET ALL PUBLISHERS RESPONSE MODEL](#get-all-publishers-model)
+GET | api/consumers | Get all consumers | [GET ALL CONSUMERS RESPONSE MODEL](#get-all-consumers-model)
+
 
 ### MODELS
 
@@ -72,3 +79,11 @@ DELETE | api/authorization/rule/{id} |  Delete rule
         
     } 
 
+##### GET ALL CONSUMERS RESPONSE MODEL
+    ]
+        consumer1: {
+            name: "",
+            channels: [ ],
+            isActive: bool
+        }      
+    ] 

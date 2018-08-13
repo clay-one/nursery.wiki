@@ -85,7 +85,7 @@ GET | api/tenant/{tenant-id}/consumers | Get all tenant's consumers |
     ]
         publisher1: {
             name: "",
-            channels: [ ],
+            channels: [ ]
         }      
     ] 
 ##### GET ALL CONSUMERS RESPONSE MODEL

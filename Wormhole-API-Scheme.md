@@ -1,1 +1,60 @@
-     Wormhole API Scheme 
+### Input channels
+Method |  Url | Title | Model
+:--- | :--- | :--- | ----
+POST | api/channels/input |  Register input channel | [INPUT CHANNEL MODEL](#intput-channel-model)
+
+
+### Output channels
+Method |  Url | Title | Model
+:--- | :--- | :--- | ----
+POST | api/channels/output |  Register output channel | [OUT CHANNEL MODEL](#out-channel-model)
+
+
+### Publish/Send messages
+
+Method |  Url | Title | Model
+:--- | :--- | :---  | ---
+POST | api/message/ |  Publish message | [PUBLISH MESSAGE MODEL](#publish-message-model)
+
+
+### Authorization
+
+Method |  Url | Title | Model
+:--- | :--- | :---  | ---
+POST | api/authorization/rule |  Register rule | [REGISTER ACL RULE MODEL](#register-acl-rule-model)
+PUT | api/authorization/rule |  Edit rule | [EDIT ACL RULE MODEL](#edit-acl-rule-model)
+DELETE | api/authorization/rule/{id} |  Delete rule 
+
+
+### MODELS
+
+##### INPUT CHANNEL MODEL
+    {
+        channelType: (i.e. push, pull, internal kafka, queue, ... ),
+        url?: '', 
+        topic?: '', 
+        filter: {
+            categories?: [ ]
+        }
+        
+    } 
+
+##### PUBLISH MESSAGE MODEL
+    { 
+        message: { }, 
+        target: { tenant?, category} 
+    }
+
+##### OUT CHANNEL MODEL
+    {
+        channelType: (i.e. push, pull, internal kafka… ),
+        url?: '', 
+        topic?: '', 
+        filter: {
+            categories: [ ], 
+            sourceApps?: [ ],
+            inputChannels?: []
+        }
+        
+    } 
+

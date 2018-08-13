@@ -13,7 +13,7 @@ POST | api/channels/output |  Register output channel | [OUT CHANNEL MODEL](#out
 ### Publish/Send messages
 
 Method |  Url | Title | Model
-:--- | :--- | :---  | ---
+:--- | :--- | :---  | ----
 POST | api/message/ |  Publish message | [PUBLISH MESSAGE MODEL](#publish-message-model)
 
 

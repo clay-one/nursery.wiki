@@ -43,7 +43,7 @@ DELETE | api/authorization/rule/{id} |  Delete rule
 
 Method |  Url | Title | Model
 :--- | :--- | :---  | ---
-GET | api/publishers | Get all publishers | [GET ALL PUBLISHERS RESPONSE MODEL](#get-all-publishers-model)
+GET | api/publishers | Get all publishers | [GET ALL PUBLISHERS RESPONSE MODEL](#get-all-publishers-response-model)
 GET | api/consumers | Get all consumers | [GET ALL CONSUMERS RESPONSE MODEL](#get-all-consumers-response-model)
 
 
@@ -79,6 +79,13 @@ GET | api/consumers | Get all consumers | [GET ALL CONSUMERS RESPONSE MODEL](#ge
         
     } 
 
+##### GET ALL PUBLISHERS RESPONSE MODEL
+    ]
+        publisher1: {
+            name: "",
+            channels: [ ],
+        }      
+    ] 
 ##### GET ALL CONSUMERS RESPONSE MODEL
     ]
         consumer1: {

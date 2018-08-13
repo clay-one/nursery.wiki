@@ -38,7 +38,7 @@ Tenant value | Category Value | Meaning
 ### Input channels
 Method |  Url | Title | Model
 :---: | :---: | :---: | ----
-POST | api/channels/output |  Register output channel | [INPUT CHANNEL MODEL](#INPUT-CHANNEL-MODEL)
+POST | api/channels/output |  Register output channel | [INPUT CHANNEL MODEL](#input-channel-model)
 
 #### INPUT CHANNEL MODEL
     {
@@ -53,7 +53,7 @@ POST | api/channels/output |  Register output channel | [INPUT CHANNEL MODEL](#I
 
 Method |  Url | Title | Model
 :---: | :---: | :---:  | ---
-POST | api/message/ |  Publish message | [PUBLISH MESSAGE MODEL](#PUBLISH-MESSAGE-MODEL)
+POST | api/message/ |  Publish message | [PUBLISH MESSAGE MODEL](#publish-message-model)
 
 #### PUBLISH MESSAGE MODEL
     { 

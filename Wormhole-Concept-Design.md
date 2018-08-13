@@ -33,6 +33,16 @@ Tenant value | Category Value | Meaning
 2. Update state (Suspend, Up, Down, ...)
 3. Shotdown/Delete
 
+## Authorization rules
+Authorization rules are applied on the following levels:
+
+### Send messages
+1. Tenant level
+2. Category level
+### Receive messages
+1. Tenant level
+2. Category level
+
 ## Api
 
 https://github.com/clay-one/nursery/wiki/Wormhole-API-Scheme

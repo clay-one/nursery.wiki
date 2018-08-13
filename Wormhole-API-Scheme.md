@@ -45,6 +45,8 @@ Method |  Url | Title | Model
 :--- | :--- | :---  | ---
 GET | api/publishers | Get all publishers | [GET ALL PUBLISHERS RESPONSE MODEL](#get-all-publishers-response-model)
 GET | api/consumers | Get all consumers | [GET ALL CONSUMERS RESPONSE MODEL](#get-all-consumers-response-model)
+GET | api/tenant/{tenant-id}/publishers | Get all tenant's publishers | 
+GET | api/tenant/{tenant-id}/consumers | Get all tenant's consumers | 
 
 
 ### MODELS

@@ -4,7 +4,7 @@ Method |  Url | Title | Model
 POST | api/channels/input |  Register input channel | [INPUT CHANNEL MODEL](#input-channel-model)
 PUT  | api/channels/input/{channel-id} | Edit input channel |
 DELETE | api/channels/input/{channel-id} | Delete input channel |
-PUT | api/channels/input/{channel-id}/deactivate |
+PUT | api/channels/input/{channel-id}/deactivate | Deactivate input channel |
 
 ### Output channels
 Method |  Url | Title | Model

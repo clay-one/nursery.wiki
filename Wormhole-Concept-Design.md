@@ -37,22 +37,41 @@ Tenant value | Category Value | Meaning
 
 ### Input channels
 Method |  Url | Title | Model
-:---: | :---: | :---: | ----
-POST | api/channels/output |  Register output channel | [INPUT CHANNEL MODEL](#input-channel-model)
+:--- | :--- | :--- | ----
+POST | api/channels/input |  Register input channel | [INPUT CHANNEL MODEL](#intput-channel-model)
 
 #### INPUT CHANNEL MODEL
     {
-        channelType: (i.e.  push, internal kafka… ),
-        url?: ‘  ‘, 
-        topic?: ‘  ‘, 
-        category: [ ], 
-        sourceApps: [ ] 
+        channelType: (i.e. push, pull, internal kafka, queue, ... ),
+        url?: '', 
+        topic?: '', 
+        filter: {
+            categories?: [ ]
+        }
+        
     } 
+
 ### Output channels
+Method |  Url | Title | Model
+:--- | :--- | :--- | ----
+POST | api/channels/output |  Register output channel | [OUT CHANNEL MODEL](#out-channel-model)
+
+#### OUT CHANNEL MODEL
+    {
+        channelType: (i.e. push, pull, internal kafka… ),
+        url?: '', 
+        topic?: '', 
+        filter: {
+            categories: [ ], 
+            sourceApps?: [ ],
+            inputChannels?: []
+        }
+        
+    } 
 ### Publish/Send messages
 
 Method |  Url | Title | Model
-:---: | :---: | :---:  | ---
+:--- | :--- | :---  | ---
 POST | api/message/ |  Publish message | [PUBLISH MESSAGE MODEL](#publish-message-model)
 
 #### PUBLISH MESSAGE MODEL
@@ -60,3 +79,11 @@ POST | api/message/ |  Publish message | [PUBLISH MESSAGE MODEL](#publish-messag
         message: { }, 
         target: { tenant?, category} 
     }
+
+### Authorization
+
+Method |  Url | Title | Model
+:---: | :--- | :---  | ---
+POST | api/authorization/rule |  Register rule | [REGISTER ACL RULE MODEL](#register-acl-rule-model)
+PUT | api/authorization/rule |  Edit rule | [EDIT ACL RULE MODEL](#edit-acl-rule-model)
+DELETE | api/authorization/rule/{id} |  Delete rule 

@@ -29,6 +29,14 @@ POST | api/authorization/rule |  Register rule | [REGISTER ACL RULE MODEL](#regi
 PUT | api/authorization/rule |  Edit rule | [EDIT ACL RULE MODEL](#edit-acl-rule-model)
 DELETE | api/authorization/rule/{id} |  Delete rule 
 
+### Consumer management
+
+Method |  Url | Title | Model
+:--- | :--- | :---  | ---
+PUT | api/ | Deactivate consumer's tenant |
+PUT | api/ | Block publisher's tenant |
+PUT | api/ | Block publisher's app |
+GET | api/ | Get all sources list | 
 
 ### MODELS
 

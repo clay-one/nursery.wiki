@@ -18,10 +18,10 @@ PUT | api/channels/output/{channel-id}/deactivate | Deactivate output channel |
 
 Method |  Url | Title | Model
 :--- | :--- | :---  | ---
-PUT | api/ | Deactivate consumer's tenant |
-PUT | api/ | Block publisher's tenant |
-PUT | api/ | Block publisher's app |
-GET | api/ | Get all sources list | 
+PUT | api/consumer/{tenant-id}/deactivate | Deactivate consumer's tenant |
+PUT | api/consumer/publisher-tenant/{tenant-id}/block | Block publisher's tenant |
+PUT | api/consumer/publisher-app/{app-id}/block | Block publisher's app |
+GET | api/consumer/publishers | Get all sources list | 
 
 
 ### Publish/Send messages

@@ -44,7 +44,7 @@ DELETE | api/authorization/rule/{id} |  Delete rule
 Method |  Url | Title | Model
 :--- | :--- | :---  | ---
 GET | api/publishers | Get all publishers | [GET ALL PUBLISHERS RESPONSE MODEL](#get-all-publishers-model)
-GET | api/consumers | Get all consumers | [GET ALL CONSUMERS RESPONSE MODEL](#get-all-consumers-model)
+GET | api/consumers | Get all consumers | [GET ALL CONSUMERS RESPONSE MODEL](#get-all-consumers-response-model)
 
 
 ### MODELS

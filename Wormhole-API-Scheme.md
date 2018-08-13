@@ -7,7 +7,7 @@ POST | api/channels/input |  Register input channel | [INPUT CHANNEL MODEL](#inp
 ### Output channels
 Method |  Url | Title | Model
 :--- | :--- | :--- | ----
-POST | api/channels/output |  Register output channel | [OUT CHANNEL MODEL](#output-channel-model)
+POST | api/channels/output |  Register output channel | [OUTPUT CHANNEL MODEL](#output-channel-model)
 
 
 ### Publish/Send messages

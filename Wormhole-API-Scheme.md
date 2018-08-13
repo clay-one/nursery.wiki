@@ -1,7 +1,7 @@
 ### Input channels
 Method |  Url | Title | Model
 :--- | :--- | :--- | ----
-POST | api/channels/input |  Register input channel | [INPUT CHANNEL MODEL](#intput-channel-model)
+POST | api/channels/input |  Register input channel | [INPUT CHANNEL MODEL](#input-channel-model)
 
 
 ### Output channels

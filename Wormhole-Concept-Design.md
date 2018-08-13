@@ -36,12 +36,27 @@ Tenant value | Category Value | Meaning
 ## Api
 
 ### Input channels
-Method |  Url | Title | Sample input
-:---: | :---: | :---: | :--- 
-POST | api/channels/output |  Register output channel |
+Method |  Url | Title | Model
+:---: | :---: | :---: | ----
+POST | api/channels/output |  Register output channel | [INPUT CHANNEL MODEL](#INPUT-CHANNEL-MODEL)
+
+#### INPUT CHANNEL MODEL
+    {
+        channelType: (i.e.  push, internal kafka… ),
+        url?: ‘  ‘, 
+        topic?: ‘  ‘, 
+        category: [ ], 
+        sourceApps: [ ] 
+    } 
 ### Output channels
 ### Publish/Send messages
 
-Method |  Url | Title | Sample input
-:---: | :---: | :---: | :--- 
-POST | api/message/ |  Publish message |
+Method |  Url | Title | Model
+:---: | :---: | :---:  | ---
+POST | api/message/ |  Publish message | [PUBLISH MESSAGE MODEL](#PUBLISH-MESSAGE-MODEL)
+
+#### PUBLISH MESSAGE MODEL
+    { 
+        message: { }, 
+        target: { tenant?, category} 
+    }

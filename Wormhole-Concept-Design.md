@@ -27,3 +27,21 @@ Tenant value | Category Value | Meaning
 0 | 1 | Publish to a category in all accessable tenants
 **1** | **0** | **INVALID**
 1 | 1 | Publish to category in a tenant
+
+## Main actions on routing table
+1. Define
+2. Update state (Suspend, Up, Down, ...)
+3. Shotdown/Delete
+
+## Api
+
+### Input channels
+Method |  Url | Title | Sample input
+:---: | :---: | :---: | :--- 
+POST | api/channels/output |  Register output channel |
+### Output channels
+### Publish/Send messages
+
+Method |  Url | Title | Sample input
+:---: | :---: | :---: | :--- 
+POST | api/message/ |  Publish message |

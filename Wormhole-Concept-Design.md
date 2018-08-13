@@ -40,7 +40,7 @@ Method |  Url | Title | Model
 :--- | :--- | :--- | ----
 POST | api/channels/input |  Register input channel | [INPUT CHANNEL MODEL](#intput-channel-model)
 
-#### INPUT CHANNEL MODEL
+##### INPUT CHANNEL MODEL
     {
         channelType: (i.e. push, pull, internal kafka, queue, ... ),
         url?: '', 
@@ -56,7 +56,7 @@ Method |  Url | Title | Model
 :--- | :--- | :--- | ----
 POST | api/channels/output |  Register output channel | [OUT CHANNEL MODEL](#out-channel-model)
 
-#### OUT CHANNEL MODEL
+##### OUT CHANNEL MODEL
     {
         channelType: (i.e. push, pull, internal kafka… ),
         url?: '', 
@@ -74,7 +74,7 @@ Method |  Url | Title | Model
 :--- | :--- | :---  | ---
 POST | api/message/ |  Publish message | [PUBLISH MESSAGE MODEL](#publish-message-model)
 
-#### PUBLISH MESSAGE MODEL
+##### PUBLISH MESSAGE MODEL
     { 
         message: { }, 
         target: { tenant?, category} 
@@ -83,7 +83,7 @@ POST | api/message/ |  Publish message | [PUBLISH MESSAGE MODEL](#publish-messag
 ### Authorization
 
 Method |  Url | Title | Model
-:---: | :--- | :---  | ---
+:--- | :--- | :---  | ---
 POST | api/authorization/rule |  Register rule | [REGISTER ACL RULE MODEL](#register-acl-rule-model)
 PUT | api/authorization/rule |  Edit rule | [EDIT ACL RULE MODEL](#edit-acl-rule-model)
 DELETE | api/authorization/rule/{id} |  Delete rule 

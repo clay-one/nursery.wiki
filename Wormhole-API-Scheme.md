@@ -14,7 +14,7 @@ POST | api/channels/output |  Register output channel | [OUT CHANNEL MODEL](#out
 
 Method |  Url | Title | Model
 :--- | :--- | :---  | ----
-POST | api/message/ |  Publish message | [PUBLISH MESSAGE MODEL](#publish-message-model)
+POST | api/message/       |  Publish message | [PUBLISH MESSAGE MODEL](#publish-message-model)
 
 
 ### Authorization

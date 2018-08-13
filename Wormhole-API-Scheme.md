@@ -7,7 +7,7 @@ POST | api/channels/input |  Register input channel | [INPUT CHANNEL MODEL](#inp
 ### Output channels
 Method |  Url | Title | Model
 :--- | :--- | :--- | ----
-POST | api/channels/output |  Register output channel | [OUT CHANNEL MODEL](#out-channel-model)
+POST | api/channels/output |  Register output channel | [OUT CHANNEL MODEL](#output-channel-model)
 
 
 ### Publish/Send messages
@@ -45,7 +45,7 @@ DELETE | api/authorization/rule/{id} |  Delete rule
         target: { tenant?, category} 
     }
 
-##### OUT CHANNEL MODEL
+##### OUTPUT CHANNEL MODEL
     {
         channelType: (i.e. push, pull, internal kafka… ),
         url?: '', 

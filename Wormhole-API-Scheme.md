@@ -10,7 +10,9 @@ PUT | api/channels/input/{channel-id}/deactivate | Deactivate input channel |
 Method |  Url | Title | Model
 :--- | :--- | :--- | ----
 POST | api/channels/output |  Register output channel | [OUTPUT CHANNEL MODEL](#output-channel-model)
-
+PUT  | api/channels/output/{channel-id} | Edit output channel |
+DELETE | api/channels/output/{channel-id} | Delete output channel |
+PUT | api/channels/output/{channel-id}/deactivate | Deactivate output channel |
 
 ### Publish/Send messages
 

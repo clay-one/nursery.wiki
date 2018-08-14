@@ -76,7 +76,8 @@ GET | api/tenant/{tenant-id}/consumers | Get all tenant's consumers |
         filter: {
             categories: [ ], 
             sourceApps?: [ ],
-            inputChannels?: []
+            inputChannels?: [],
+            tags?: []
         }
         
     } 

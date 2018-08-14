@@ -1,15 +1,15 @@
-[Home](..)
+[Home](https://github.com/clay-one/nursery/wiki)
 
 ### BlackWhole
 
-- [Service scope definition](../BlackWhole-Service-Scope-Definition)
+- [Service scope definition](/clay-one/nursery/wiki/BlackWhole-Service-Scope-Definition)
 
 ### Wormhole
 
-- [Service scope definition](../Wormhole-Service-Scope-Definition)
-- [Concept design](../Wormhole-Concept-Design)
-- [API scheme](../Wormhole-API-Scheme)
+- [Service scope definition](/clay-one/nursery/wiki/Wormhole-Service-Scope-Definition)
+- [Concept design](/clay-one/nursery/wiki/Wormhole-Concept-Design)
+- [API scheme](/clay-one/nursery/wiki/Wormhole-API-Scheme)
 
 ### Enzyme
 
-- [Service scope definition](../Enzyme-Service-Scope-Definition)
+- [Service scope definition](/clay-one/nursery/wiki/Enzyme-Service-Scope-Definition)

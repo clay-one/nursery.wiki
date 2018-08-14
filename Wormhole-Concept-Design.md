@@ -11,7 +11,7 @@ You can find details about `Wormhole` service definition and scope in [this](htt
 3. Input channel: Channel that a message publisher would use to send its messages
 4. Output channel: Channel that a message consumer would use to receive its messages
 5. Category: Something like message types (DeliveryNotifications, RegisterationNotification and ...)
-
+5. Tag: When you need to deliver a message to different consumers listening in one category you can assign tags to messages and filter tags on consumers to get specific tagged messages.
 The following figure is demonstrating the concepts.
 
 ![Main image](https://raw.githubusercontent.com/clay-one/nursery/master/worm-hole/docs/MainDiagram.png "Main image")

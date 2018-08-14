@@ -18,6 +18,7 @@ The following figure is demonstrating the concepts.
 
 ## Notes
 1. Publisher doesn't need to know consumer's AppId to be able to publish message
+2. Tags for an output channel may be inserted automatically after registering the channel by end user
 
 ## Tenant, Category truth matrix
 

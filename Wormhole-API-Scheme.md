@@ -73,11 +73,11 @@ GET | api/tenant/{tenant-id}/consumers | Get all tenant's consumers |
         channelType: (i.e. push, pull, internal kafka… ),
         url?: '', 
         topic?: '', 
+        tags?: [],
         filter: {
             categories: [ ], 
             sourceApps?: [ ],
-            inputChannels?: [],
-            tags?: []
+            inputChannels?: []
         }
         
     } 

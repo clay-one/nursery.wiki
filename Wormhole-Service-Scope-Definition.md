@@ -62,5 +62,4 @@ Yet to be discussed
 
 ## Open Issues / Problems
 
-- Would it be used both inside and outside of DMZ?
 

@@ -23,6 +23,7 @@ The following table specifies which of the concerns should be addressed by the W
 - Handle dynamic data (dynamic schema)
 - Support pub/sub
 - Broadcast (support global notifications)
+- Output load balancing
 
 ### MAYBE
 

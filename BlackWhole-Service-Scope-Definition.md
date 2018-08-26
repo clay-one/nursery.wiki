@@ -36,6 +36,10 @@ Yet to be discussed
 - Partial schema model
 - Query language structure
 
+## Concepts
+
+Teh concepts adopted/introduced in BlackWhole could be found in [this](/clay-one/nursery/wiki/BlackWhole-concept-design) document
+
 ## Event Model
 
 ``` csharp

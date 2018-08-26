@@ -3,6 +3,7 @@
 ### BlackWhole
 
 - [Service scope definition](/clay-one/nursery/wiki/BlackWhole-Service-Scope-Definition)
+- [Concept definition](/clay-one/nursery/wiki/BlackWhole-concept-design)
 
 ### Wormhole
 

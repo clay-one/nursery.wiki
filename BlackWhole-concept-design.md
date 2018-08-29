@@ -14,8 +14,10 @@
 
 * **[A]Sync Queries**:
 
-    * **Sync** queries are refere to the type of queries that results in an immediate data returned from `BlackWhole`.
+    * **Sync** queries are refered to the type of queries that result in immediate response of the queried data from `BlackWhole`.
     
-    * **Async** queries are refered to the type of queries that result in a callback notification from `BlackWhole`. In either case the returned data could be in various forms including but not limited to `Stream`, `SocketIO`, `JSON`, etc.
+    * **Async** queries are refered to the type of queries that result in a callback notification from `BlackWhole`.
+    
+    In either case the returned data could be in various forms including but not limited to `Stream`, `SocketIO`, `JSON`, etc.
 
 * **Data Immutability**: The data logged in `BlackWhole` is not updated although it could be appended to. The data could also accept multiple tags if neccessary.

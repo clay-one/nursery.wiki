@@ -8,7 +8,7 @@
 
 * **Correlation**: The system defines two types of correlation between stored events:
         
-    * **Tight** correlation: Correlation between a new event being stored and an old event throught it's unique identitfier. 
+    * **Tight** correlation: Correlation between a new event being stored and an old event through it's unique identitfier. 
     
     * **Loose** correlation: Correlation between multiple events sharing one or more tags
 

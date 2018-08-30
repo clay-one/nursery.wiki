@@ -37,7 +37,8 @@ At this level of R&D, we didn’t find a message broker which totally covers our
 - Text-based protocol
 - Event streaming service
 - Last/Initial value caching
-What NATS does not provide:
+
+#### What NATS does not provide:
 - Persistence
 - Transactions
 - Enhanced delivery modes

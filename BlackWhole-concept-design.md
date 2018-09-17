@@ -16,7 +16,7 @@
     
     * **Loose** correlation: Correlation between multiple events sharing one or more tags
 
-* **[A]Sync Queries**:
+* **Queries**:
 
     * **Sync** queries are refered to the type of queries that result in immediate response dataset from `BlackWhole`.
     

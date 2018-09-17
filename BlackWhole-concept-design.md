@@ -2,9 +2,13 @@
 
 ## Main concepts
 
-* **Event**: The message with which systems store their data in `BlackWhole`. The stored data is accompanied with a unique identifier which other systems could use for further queries or correlation specification actions.
+* **Tenant**: Tenants are the users of `BlackWhole`. They add data to it via specific mechanisms or query the system for a specific set of data. Each tenant might have more than one application interacting with `BlackWhole`.
 
-* **Payload (Data)**: The actual data getting stored in `BlackWhole`. The data is immutable and has some arbitrary attributes (TTL, ACL, etc.) 
+* **Event**: The message with which tenants store their data in `BlackWhole`. The stored data is accompanied with a unique identifier which other systems could use for further queries or correlation specification actions.
+
+* **Payload (Data)**: The actual data getting stored in `BlackWhole`. The data is immutable and has some optional arbitrary attributes (TTL, ACL, tag, etc.) 
+
+* **Tag**: Additional user-specific attribute[s]. Systems could add multiple tags to an input event for further queries. Events with similiar tags are also considered loosly correlated.
 
 * **Correlation**: The system defines two types of correlation between stored events:
         
@@ -14,10 +18,10 @@
 
 * **[A]Sync Queries**:
 
-    * **Sync** queries are refered to the type of queries that result in immediate response of the queried data from `BlackWhole`.
+    * **Sync** queries are refered to the type of queries that result in immediate response dataset from `BlackWhole`.
     
-    * **Async** queries are refered to the type of queries that result in a callback notification from `BlackWhole`.
+    * **Async** queries are refered to the type of queries that result in a callback notification containing the result dataset from `BlackWhole`.
     
     In either case the returned data could be in various forms including but not limited to `Stream`, `SocketIO`, `JSON`, etc.
 
-* **Data Immutability**: The data logged in `BlackWhole` is not updated although it could be appended to. The data could also accept multiple tags if neccessary.
+* **Data Immutability**: The data logged in `BlackWhole` is not updatable although it could be appended to. The data could also accept multiple tags if neccessary.

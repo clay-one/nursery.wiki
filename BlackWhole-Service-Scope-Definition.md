@@ -8,8 +8,8 @@ BlackWhole is a data store capable of storing various schemas of data. It should
 
 The following table specifies which of the concerns should be addressed by the BlackWhole, and which of them are irrelevant.
 
-YES | MAYBE | NO
---- | ----- | --
+| YES | MAYBE | NO |
+| --- | ----- |--
 Store historical data | Appendable data | Full schema validation
 Enforce high-level data schema (partial schema) | Removable data (upon policy or TTL or something being fired) | Notification upon specific events
 Have immutable data structure (not updatable) | Accounting | Graphical User Interface

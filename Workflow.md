@@ -1,4 +1,4 @@
-# Workflow
+# How we start
 
 Here's how we grow and elaborate a simple idea and decide if it's a good idea to spend time on it. This can be applied to a project or a new product:
 
